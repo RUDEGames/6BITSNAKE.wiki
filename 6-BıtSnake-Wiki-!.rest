@@ -1,0 +1,24 @@
+** Welcome to the 6-BITSNAKE wiki!
+
+
+* To start the game ; run the 6-BitSnake file. (using the F5 command in Visual Studio)
+
+* Activate the game with the Start button on the output form. ( OYNA!)
+
+* Game information; assignment orientation keys W A S D and Up, Down, Left, Right. 
+
+* As you eat the bait with our snake, you will earn a score. 
+
+* Also, you should be careful not to eat yourself or hit the walls. 
+
+* Form will guide you to play again when the game ends. ( Oyun Bitti! Bi Daha Dene) OK..
+
+
+
+** IMAGES..
+
+* Game Start Form -- https://hizliresim.com/eDe3j1 
+* Game Form -- https://hizliresim.com/yZ5iYg
+* End Game -- https://hizliresim.com/IQat41
+
+                                                                                           *** The game was developed in Visual Studio by RUDEGames ***
